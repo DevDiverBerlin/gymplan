@@ -4,7 +4,7 @@ Trainingsplan, Ernährung und Sprachtrainer als private Android-App. Jeder hat s
 
 ## [➡️ App herunterladen](https://github.com/DevDiverBerlin/gymplan/releases/latest/download/GymPlan.apk)
 
-Nur für Android ab Version 9, nicht für iPhone. Rund 100 MB, am besten im WLAN laden.
+Nur für Android ab Version 9, nicht für iPhone. Rund 130 MB, am besten im WLAN laden.
 
 1. Auf den Link oben tippen und die Datei nach dem Laden öffnen.
 2. Fragt Android nach unbekannten Quellen, „Einstellungen“ öffnen und die Installation für deinen Browser erlauben. Der Hinweis kommt bei jeder App, die nicht aus dem Play Store stammt.
